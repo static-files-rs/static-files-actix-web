@@ -1,0 +1,13 @@
+[package]
+name = "static-files-actix-web-demo"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+actix-web = "4"
+static-files = "0.3.1"
+static-files-actix-web = { path = "../.." }
+
+[build-dependencies]
+static-files = "0.3.1"
