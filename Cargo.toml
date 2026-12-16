@@ -11,10 +11,10 @@ keywords = ["actix", "http", "web", "static"]
 categories = ["web-programming::http-server"]
 
 [features]
-default = ["static-files-03"]
-static-files-02 = []
+default = ["change-detection", "static-files-03"]
+static-files-02 = ["actix-web-static-files/static-files-02"]
 static-files-03 = ["actix-web-static-files/static-files-03"]
 change-detection = ["actix-web-static-files/change-detection"]
 
 [dependencies]
-actix-web-static-files = "4.1"
+actix-web-static-files = { version = "4.1", default-features = false }

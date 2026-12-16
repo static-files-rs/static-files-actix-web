@@ -23,5 +23,5 @@ use static_files_actix_web::ResourceFiles;
 ## Version compatibility
 
 - Crate major version tracks `actix-web` `4.x` and `actix-web-static-files` `4.x`.
-- `static-files` API lines are separate Cargo features: `static-files-02` (legacy default) and `static-files-03`.
+- `static-files` API lines are separate Cargo features: default `static-files-03`, optional legacy `static-files-02`.
 - Incompatible `static-files` lines are additive features; changing the default or removing a line is a breaking version change.
