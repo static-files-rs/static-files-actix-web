@@ -1,0 +1,20 @@
+[package]
+name = "static-files-actix-web"
+version = "4.0.0"
+authors = ["Alexander Korolev <alexander.korolev.germany@gmail.com>"]
+edition = "2021"
+rust-version = "1.82"
+description = "Actix Web integration for static-files embedded resources (compatibility alias for actix-web-static-files)."
+license = "Unlicense OR MIT"
+repository = "https://github.com/kilork/static-files-actix-web"
+keywords = ["actix", "http", "web", "static"]
+categories = ["web-programming::http-server"]
+
+[features]
+default = ["static-files-03"]
+static-files-02 = []
+static-files-03 = ["actix-web-static-files/static-files-03"]
+change-detection = ["actix-web-static-files/change-detection"]
+
+[dependencies]
+actix-web-static-files = "4.1"
