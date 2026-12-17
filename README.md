@@ -17,11 +17,11 @@ This crate is the reserved-name facade for [`actix-web-static-files`](https://cr
 ```toml
 [dependencies]
 actix-web = "4"
-static-files = "0.3.1"
+static-files = "0.3.2"
 static-files-actix-web = "4"
 
 [build-dependencies]
-static-files = "0.3.1"
+static-files = "0.3.2"
 ```
 
 For the legacy `static-files` 0.2 API line:
