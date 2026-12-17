@@ -1,13 +1,13 @@
 # static-files-actix-web
 
-[Actix Web](https://docs.rs/actix-web/4/actix_web/) integration for embedding [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) resources.
+[Actix Web](https://crates.io/crates/actix-web) integration for embedding [`static-files`](https://crates.io/crates/static-files) resources.
 
-This crate is the reserved-name facade for [`actix-web-static-files`](https://docs.rs/actix-web-static-files/); it re-exports the maintained Actix Web implementation under the `static-files-actix-web` name.
+This crate is the reserved-name facade for [`actix-web-static-files`](https://crates.io/crates/actix-web-static-files); it re-exports the maintained Actix Web implementation under the `static-files-actix-web` name.
 
 ## Features
 
 - Embeds static assets in the binary at compile time.
-- Serves embedded assets through an [Actix Web](https://docs.rs/actix-web/4/actix_web/) [`ResourceFiles`](https://docs.rs/actix-web-static-files/latest/actix_web_static_files/struct.ResourceFiles.html) service.
+- Serves embedded assets through an [Actix Web](https://crates.io/crates/actix-web) [`ResourceFiles`](https://docs.rs/actix-web-static-files/latest/actix_web_static_files/struct.ResourceFiles.html) service.
 - ETag generation with `If-None-Match` (`304`) and `If-Match` (`412`) handling.
 - `GET` and `HEAD` support, `index.html` resolution, and SPA fallback handling.
 - Explicit `static-files` compatibility features (`static-files-02`, `static-files-03`).
@@ -17,11 +17,11 @@ This crate is the reserved-name facade for [`actix-web-static-files`](https://do
 ```toml
 [dependencies]
 actix-web = "4"
-static-files = "0.3.3"
+static-files = "0.3.4"
 static-files-actix-web = "4"
 
 [build-dependencies]
-static-files = "0.3.3"
+static-files = "0.3.4"
 ```
 
 For the legacy `static-files` 0.2 API line:
@@ -95,7 +95,7 @@ curl -i -X POST http://127.0.0.1:8080/       # 405 Method Not Allowed
 
 ## Version compatibility
 
-- Crate major version tracks [`actix-web`](https://docs.rs/actix-web/4/actix_web/) `4.x` and [`actix-web-static-files`](https://docs.rs/actix-web-static-files/) `4.x`.
+- Crate major version tracks [`actix-web`](https://crates.io/crates/actix-web) `4.x` and [`actix-web-static-files`](https://crates.io/crates/actix-web-static-files) `4.x`.
 - Default features enable `change-detection` and `static-files-03`; optional legacy `static-files-02` is available with `default-features = false`.
 - Incompatible `static-files` API lines are additive Cargo features. Changing the default line or removing a supported line is a breaking crate version change.
 
