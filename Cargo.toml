@@ -1,6 +1,6 @@
 [package]
 name = "static-files-actix-web"
-version = "4.0.3"
+version = "4.0.4"
 authors = ["Alexander Korolev <alexander.korolev.germany@gmail.com>"]
 edition = "2021"
 rust-version = "1.82"
@@ -17,4 +17,4 @@ static-files-03 = ["actix-web-static-files/static-files-03"]
 change-detection = ["actix-web-static-files/change-detection"]
 
 [dependencies]
-actix-web-static-files = { version = "4.1", default-features = false }
+actix-web-static-files = { version = "4.1.6", default-features = false }

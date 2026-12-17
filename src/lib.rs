@@ -1,4 +1,4 @@
-//! Compatibility facade for [`actix_web_static_files`], the [Actix Web](https://docs.rs/actix-web/4/actix_web/) integration for [`static-files`](https://docs.rs/static-files/0.3.4/static_files/).
+//! Compatibility facade for [`actix_web_static_files`], the [Actix Web](https://docs.rs/actix-web/4/actix_web/) integration for [`static-files`](https://docs.rs/static-files/0.3.5/static_files/).
 //!
 //! `actix-web-static-files` is the maintained Actix Web integration crate.
 //! This crate exists for the reserved `static-files-actix-web` name and
