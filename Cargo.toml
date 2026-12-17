@@ -6,7 +6,7 @@ edition = "2021"
 rust-version = "1.82"
 description = "Actix Web integration for static-files embedded resources (compatibility alias for actix-web-static-files)."
 license = "Unlicense OR MIT"
-repository = "https://github.com/kilork/static-files-actix-web"
+repository = "https://github.com/static-files-rs/static-files-actix-web"
 keywords = ["actix", "http", "web", "static"]
 categories = ["web-programming::http-server"]
 

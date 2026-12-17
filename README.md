@@ -66,7 +66,7 @@ async fn main() -> std::io::Result<()> {
 
 ## Runnable example
 
-A complete demo with `build.rs`, generated resources, and an Actix Web server lives in [`examples/demo`](https://github.com/kilork/static-files-actix-web/tree/main/examples/demo):
+A complete demo with `build.rs`, generated resources, and an Actix Web server lives in [`examples/demo`](https://github.com/static-files-rs/static-files-actix-web/tree/main/examples/demo):
 
 ```bash
 cd examples/demo
